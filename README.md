@@ -1,51 +1,43 @@
-# 🚀 **SPACE FIGHTER GAME** 🛸
+<div align="center">
 
-Welcome to **Space Fighter**, an action-packed 2D space game where you defend the galaxy from a swarm of alien invaders! 🌌 Get ready to embark on an **interstellar adventure** filled with fast-paced shooting, deadly enemies, and epic space battles!
+# 🚀 SPACE FIGHTER — Neon Arcade Edition
 
----
+**Defend the galaxy in a neon pixel-art arcade shooter. Clear alien waves, grab power-ups, beat your best score.**
 
-## 🕹️ **Game Features**
+### [▶ PLAY NOW IN YOUR BROWSER](https://faaiz-ali-ahmad.github.io/Space-Fighter-Game/)
 
-- 🎯 **Arcade-style gameplay**: Shoot 'em up, dodge enemy fire, and stay alive as long as you can!
-- 🛠️ **HTML5 Game**: Built with **HTML, CSS, JavaScript, and TypeScript** for modern web browsers.
-- 🏆 **Lose Condition**: If enemies reach your spaceship or you fail to defend the base, it's **game over**!
-- ⏳ **Time Challenge**: How fast can you destroy all the enemies? Your time is tracked!
+<img src="docs/title.png" width="300" alt="Title screen"/> <img src="docs/gameplay.png" width="300" alt="Gameplay"/>
 
----
+</div>
 
-## 🎮 **How to Play**
+## 🕹️ Features
+- **Endless waves.** Every wave starts lower and marches faster, and from wave 3 the top row takes two hits.
+- **Classic march.** The formation speeds up as you thin it out, with a step-by-step beat.
+- **Mystery UFO** that drops a rare power-up.
+- **Power-ups:** double shot, rapid fire, shield and extra life.
+- **Speed bonus** for clearing a wave fast, plus a saved high score.
+- **Game feel:** particles, screen shake, hit flashes, glow and synth sound effects (all generated in code).
+- **Plays anywhere:** keyboard on desktop, on-screen buttons on phones, scales to any screen.
 
-1. Move your spaceship using the **arrow keys** or **WASD** keys. 🚀
-2. Shoot your lasers with the **space bar** to destroy enemies. 🔫
-3. Survive the enemy waves and prevent them from reaching the bottom of the screen!
-4. Keep an eye on your time ⏰ and aim for the **fastest clear**!
+## 🎮 Controls
+| Action | Keys |
+|---|---|
+| Move | ← → or A D |
+| Fire (hold) | Space, W or ↑ |
+| Pause | P or Esc |
+| Mute | M |
 
----
+On mobile, use the ◀ FIRE ▶ buttons.
 
-## 💻 **Technology Stack**
+## 💻 Tech
+Pure **HTML5 Canvas + vanilla JavaScript**, no libraries and no image files. All sprites are pixel maps drawn in code, and all sounds are synthesized with the Web Audio API. It uses a fixed-timestep game loop at 120 Hz.
 
-- **HTML**: Structure of the game
-- **CSS**: Styling and layout
-- **JavaScript**: Game mechanics
-- **TypeScript**: Type-safe game logic
-
----
-
-## 🚀 **Getting Started**
-
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/Faaiz-Ali-Ahmad/Space-Fighter-Game
-    ```
-2. Open the `index.html` file in your web browser.
-3. Start playing and defend the galaxy! 🌟
-
----
-
-## 🏅 **Credits**
-
-Game developed by **Faaiz Ali Ahmad** 💻 | [LinkedIn](https://www.linkedin.com/in/faaiz-ali-ahmad/))
+## 🚀 Run locally
+```bash
+git clone https://github.com/Faaiz-Ali-Ahmad/Space-Fighter-Game
+cd Space-Fighter-Game
+# open index.html in your browser
+```
 
 ---
-
-**_Good luck, pilot! The galaxy depends on you!_** ✨
+Made by **[Faaiz Ali Ahmad](https://github.com/Faaiz-Ali-Ahmad)** · [LinkedIn](https://www.linkedin.com/in/faaiz-ali-ahmad/)

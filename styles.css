@@ -1,76 +1,12 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #555844;
-    color: rgb(255, 226, 7);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-}
-
-#game {
-    text-align: center;
-    position: relative;
-}
-
-canvas {
-    display: block;
-    margin: 0 auto;
-    background-color: #202020;
-    border: 2px solid #1a1929;
-}
-
-#win-screen {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    color: white;
-    font-size: 24px;
-}
-
-#restartButton {
-    margin-top: 20px;
-    padding: 10px 20px;
-    font-size: 16px;
-    background-color: #00FF00;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-#restartButton:hover {
-    background-color: #00CC00;
-}
-/* Existing styles */
-
-#lose-screen {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    color: white;
-    font-size: 24px;
-}
-
-#restartButtonLose {
-    margin-top: 20px;
-    padding: 10px 20px;
-    font-size: 16px;
-    background-color: #FF0000;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-#restartButtonLose:hover {
-    background-color: #CC0000;
-}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#05060f;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+body{display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(900px 600px at 50% -10%,#1b1446 0%,transparent 60%),radial-gradient(700px 500px at 50% 120%,#2a0f33 0%,transparent 60%),#05060f}
+#wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px}
+canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges;border-radius:10px;
+  box-shadow:0 0 0 2px #1f2a44,0 0 60px rgba(34,211,238,.18),0 30px 80px -20px rgba(244,114,182,.35)}
+#touch{display:none;gap:10px;width:100%}
+#touch button{flex:1;font:12px 'Press Start 2P',monospace;color:#e6edf3;background:#0f1524;border:2px solid #1f2a44;border-radius:12px;padding:18px 0;touch-action:none}
+#touch button[data-k=fire]{flex:1.4;color:#05060f;background:linear-gradient(90deg,#22d3ee,#f472b6);border:0}
+#touch button.on{filter:brightness(1.4)}
+@media (hover:none) and (pointer:coarse){#touch{display:flex}}

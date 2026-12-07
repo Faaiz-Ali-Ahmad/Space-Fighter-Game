@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Space Fighter Game</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#05060f">
+<title>Space Fighter — Neon Arcade</title>
+<meta name="description" content="Defend the galaxy in this neon pixel arcade shooter. Clear alien waves, grab power-ups and beat your best score.">
+<meta property="og:title" content="Space Fighter — Neon Arcade">
+<meta property="og:description" content="Clear alien waves, grab power-ups and beat your best score. Play free in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Crect width='9' height='9' fill='%2305060f'/%3E%3Cpath d='M4 1h1v2h1v2h1v2H6V6H3v1H2V5h1V3h1z' fill='%2367e8f9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div id="game">
-        <h1>Welcome to Space Fighter Game!!</h1>
-        <canvas id="gameCanvas"></canvas>
-        <div id="win-screen" style="display: none;">
-            <p>You Win!</p>
-            <button id="restartButton">Restart</button>
-        </div>
-        <div id="lose-screen" style="display: none;">
-            <p>You Lose!</p>
-            <p id="timeTaken"></p>
-            <button id="restartButtonLose">Restart</button>
-        </div>
-    </div>
-    <script src="script.js"></script>
+<main id="wrap">
+  <canvas id="game" width="480" height="640" aria-label="Space Fighter game"></canvas>
+  <div id="touch" aria-hidden="true">
+    <button data-k="left">◀</button><button data-k="fire">FIRE</button><button data-k="right">▶</button>
+  </div>
+</main>
+<script src="game.js"></script>
 </body>
 </html>
