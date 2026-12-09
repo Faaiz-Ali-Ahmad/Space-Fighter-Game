@@ -104,6 +104,7 @@ const Audio = (() => {
 const keys = {};
 const pressed = new Set();
 addEventListener('keydown', e => {
+  if (e.altKey || e.ctrlKey || e.metaKey) return; // leave browser shortcuts (Alt+← back, etc.) alone
   if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', ' '].includes(e.key)) e.preventDefault();
   if (!keys[e.code]) pressed.add(e.code);
   keys[e.code] = true; Audio.init();
