@@ -39,5 +39,12 @@ cd Space-Fighter-Game
 # open index.html in your browser
 ```
 
+🐾 Liked this? Try my other game, **[NEON PAWS](https://faaiz-ali-ahmad.github.io/neon-paws/)**: a cyber-cat survivors arcade game.
+
 ---
-Made by **[Faaiz Ali Ahmad](https://github.com/Faaiz-Ali-Ahmad)** · [LinkedIn](https://www.linkedin.com/in/faaiz-ali-ahmad/)
+
+<div align="center">
+
+Made by **[Faaiz Ali Ahmad](https://github.com/Faaiz-Ali-Ahmad)** · [Portfolio](https://faaiz-ali-ahmad-portfolio.vercel.app) · [Pixel room](https://faaiz-ali-ahmad.github.io/) · [LinkedIn](https://www.linkedin.com/in/faaiz-ali-ahmad/) · [Let's collaborate](https://faaiz-ali-ahmad.github.io/Faaiz-Ali-Ahmad/)
+
+</div>
